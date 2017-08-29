@@ -1,1 +1,1 @@
-**I**ntuitive **S**cript **C**ollection for PRO
+**Intuitive Script Collection** for PRO
